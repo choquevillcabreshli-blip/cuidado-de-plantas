@@ -1,0 +1,63 @@
+*{
+    font-size: beige (3, 3, 3);
+}
+h2{
+    margin: 50px;
+   background-color: beige;
+
+}
+body{
+    background-color: beige (3, 3, 3);
+
+
+
+      background-color: rgb(247, 244, 244); 
+      color: beige (3, 3, 3);            
+      font-family: Arial, sans-serif;
+    
+
+    }
+
+    .galeria {
+      display: flex;            
+      justify-content: center;  
+      gap: 60px;                
+      margin-top: 50px;
+    }
+
+    .item {
+           margin-top: 20px;
+      text-align: center; 
+    }
+
+    .item img {
+           margin-top: 20px;
+      width: 150px;  
+      height: auto;
+      border-radius: 10px; 
+    }
+
+    .item p {
+      margin-top: 20px;
+      font-size: 18px;
+    }
+    
+  .contenedor {
+      display: flex;
+      flex-wrap: wrap;  
+      justify-content: center;
+      gap: 20px;         
+    }
+    .contenedor img {
+      width: 150px;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    
+    .planta {
+  width: 150px;
+  height: 150px;
+  object-fit: cover; /* Ajusta sin deformar la imagen */
+  border-radius: 10px; /* Opcional: bordes redondeados */
+}
